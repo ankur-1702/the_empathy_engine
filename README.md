@@ -2,6 +2,8 @@
 
 **Giving AI a Human Voice** - An AI-powered service that dynamically modulates the vocal characteristics of synthesized speech based on the detected emotion of the source text.
 
+Link: https://the-empathy-engine-iota.vercel.app/
+
 ## Overview
 
 The Empathy Engine bridges the gap between text-based sentiment and expressive, human-like audio output. It analyzes input text to detect emotions and then generates speech with dynamically adjusted vocal parameters (rate, pitch, volume) that match the detected emotional tone.
